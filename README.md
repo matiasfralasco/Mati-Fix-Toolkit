@@ -86,7 +86,7 @@ El toolkit se ejecuta desde un **menú centralizado** que:
 
 1. Clonar o descargar el repositorio:
 bash
-   git clone https://github.com/tuusuario/mati-fix-toolkit.git
+   git clone https://github.com/matiasfralasco/mati-fix-toolkit.git
 
 
 2. Ejecutar:
